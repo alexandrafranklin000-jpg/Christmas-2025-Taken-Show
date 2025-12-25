@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2025 Christmas Talent Show</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Tangerine', cursive;
+            background: linear-gradient(180deg, #B01B2E, #fff);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .frame {
+            position: relative;
+            width: 95%;
+            height: 95%;
+            border: 8px solid #fff;
+            outline: 3px solid #fef5d7;
+            outline-offset: -12px;
+            box-sizing: border-box;
+            background: linear-gradient(to bottom right, #B01B2E, #ffefdb);
+            overflow: hidden;
+            box-shadow: 0 0 35px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 4rem;
+            color: #fff;
+            text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.6), 0 0 10px rgba(255, 215, 0, 0.6);
+        }
+
+        header h2 {
+            margin: 5px 0 0;
+            font-size: 2rem;
+            font-weight: 400;
+            color: #fff;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5), 0 0 8px rgba(255, 215, 0, 0.5);
+        }
+
+        .carousel {
+            display: flex;
+            overflow-x: auto;
+            gap: 15px;
+            padding: 0 10px 10px;
+            flex-grow: 1;
+            align-items: center;
+            scroll-behavior: smooth;
+            scroll-snap-type: x mandatory;
+        }
+
+        .slide {
+            flex: 0 0 60%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            scroll-snap-align: start;
+        }
+
+        .slide img {
+            width: 100%;
+            height: auto;
+            max-height: 80%;
+            border-radius: 12px;
+            border: 6px solid #fff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            object-fit: contain;
+            background: #fff;
+        }
+
+        .carousel::-webkit-scrollbar {
+            display: none;
+        }
+
+        .link-button {
+            margin: 10px 0;
+            padding: 12px 25px;
+            background: #fff;
+            color: #B01B2E;
+            font-size: 1.5rem;
+            font-family: 'Tangerine', cursive;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .link-button:hover {
+            background: #ffdede;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="frame">
+        <header>
+            <h1>2025 Christmas Talent Show</h1>
+            <h2>I love my family!</h2>
+        </header>
+
+        <div class="carousel">
+            <div class="slide"><img src="franklinfam.jpeg" alt="Christmas photo 1"></div>
+            <div class="slide"><img src="christina.jpeg" alt="Christmas photo 2"></div>
+            <div class="slide"><img src="robgood.JPG" alt="Christmas photo 3"></div>
+            <div class="slide"> <img src="robfunny.jpeg" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="bekah.jpeg" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="kylecute.jpeg" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="kylefunny.jpeg" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="stephenfunny.jpeg" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="abicute.jpeg" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="abifunny.jpeg" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="myfam1.JPG" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="myfam2.JPG" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="dad.JPG" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="mom.jpeg" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="jack.jpeg" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="cordelia.jpeg" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="chris.jpeg" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="will&nora.jpeg" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="sam.JPG" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="jennifer.JPG" alt="Christmas photo 3"> </div>
+            <div class="slide"> <img src="me.jpeg" alt="Christmas photo 3"> </div>
+            <!-- Add more photos as needed -->
+        </div>
+
+        <a href="cheatsheet.html" class="link-button">Go to Nicknames</a>
+    </div>
+
+</body>
+
+</html>
